@@ -134,8 +134,9 @@
         "addressCountry": "GB"
       },
       "areaServed": [
-        { "@type": "Country", "name": "Wales" },
-        { "@type": "AdministrativeArea", "name": "North Wales" },
+  { "@type": "Country", "name": "United Kingdom" },
+  { "@type": "Country", "name": "Wales" },
+  { "@type": "AdministrativeArea", "name": "North Wales" },
 
         { "@type": "AdministrativeArea", "name": "Isle of Anglesey" },
         { "@type": "AdministrativeArea", "name": "Gwynedd" },
@@ -195,6 +196,13 @@
 "IB tutoring",
 "AP tutoring",
 "Vocational tutoring",
+"Criminology tutoring",
+"Level 3 Criminology tutoring",
+"Uniformed Protective Services tutoring",
+"Public Services tutoring",
+"Army preparation tutoring",
+"British Army entry preparation",
+"Career and entry preparation tutoring",
 "Foundation year tutoring",
 "Professional qualification tutoring",
 "GMAT preparation",
@@ -362,7 +370,7 @@
   "name": "North Wales Tutoring Group Tutors",
   "description": "Online tutor directory for Primary, KS3, GCSE, A-Level and university tuition across North Wales, Wales and the UK.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
-  "numberOfItems": 42,
+  "numberOfItems": 43,
   "url": "https://northwalestutoring.com/find-tutors-north-wales-uk.html",
 
  "itemListElement": [
@@ -817,17 +825,50 @@
       "url": "https://northwalestutoring.com/tutor-anne.html"
     }
   },
-  {
-    "@type": "ListItem",
-    "position": 42,
-    "url": "https://northwalestutoring.com/tutor-aimee.html",
-    "item": {
-      "@type": "Person",
-      "@id": "https://northwalestutoring.com/#tutor-aimee-charleson",
-      "name": "Aimee",
-      "url": "https://northwalestutoring.com/tutor-aimee.html"
-    }
+ {
+  "@type": "ListItem",
+  "position": 42,
+  "url": "https://northwalestutoring.com/tutor-aimee.html",
+  "item": {
+    "@type": "Person",
+    "@id": "https://northwalestutoring.com/#tutor-aimee-charleson",
+    "name": "Aimee",
+    "url": "https://northwalestutoring.com/tutor-aimee.html"
   }
+},
+{
+  "@type": "ListItem",
+  "position": 43,
+  "url": "https://northwalestutoring.com/tutor-rob.html",
+  "item": {
+    "@type": "Person",
+    "@id": "https://northwalestutoring.com/#tutor-rob",
+    "name": "Rob",
+    "url": "https://northwalestutoring.com/tutor-rob.html",
+    "image": "https://northwalestutoring.com/images/rob-criminology-tutor-uk.jpg",
+    "jobTitle": [
+      "Qualified Further Education Teacher",
+      "Criminology Tutor",
+      "Uniformed Protective Services Tutor",
+      "Course Leader",
+      "Examiner",
+      "Moderator"
+    ],
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Liverpool, United Kingdom"
+    },
+    "knowsAbout": [
+      "Criminology",
+      "Uniformed Protective Services",
+      "Public Services",
+      "Army Preparation",
+      "British Army Entry Preparation",
+      "Level 3 Education",
+      "Exam Preparation"
+    ]
+  }
+}
 ]
 }
 
@@ -1061,6 +1102,14 @@
   Vocational
 </button>
 
+<button
+  type="button"
+  class="filter-btn level-filter-btn"
+  data-level="careerprep"
+>
+  Career &amp; Entry Preparation
+</button>
+
     <button
       type="button"
       class="filter-btn level-filter-btn"
@@ -1221,6 +1270,30 @@
   data-subject="sociology"
 >
   Sociology
+</button>
+
+<button
+  type="button"
+  class="filter-btn subject-filter-btn"
+  data-subject="criminology"
+>
+  Criminology
+</button>
+
+<button
+  type="button"
+  class="filter-btn subject-filter-btn"
+  data-subject="uniformedprotectiveservices"
+>
+  Uniformed Protective Services
+</button>
+
+<button
+  type="button"
+  class="filter-btn subject-filter-btn"
+  data-subject="armypreparation"
+>
+  Army Preparation
 </button>
 
 <button
@@ -1385,6 +1458,10 @@
   Vocational
 </option>
 
+<option value="careerprep">
+  Career &amp; Entry Preparation
+</option>
+
   <option value="university">
     University
   </option>
@@ -1475,6 +1552,18 @@
 
 <option value="sociology">
   Sociology
+</option>
+
+<option value="criminology">
+  Criminology
+</option>
+
+<option value="uniformedprotectiveservices">
+  Uniformed Protective Services
+</option>
+
+<option value="armypreparation">
+  Army Preparation
 </option>
 
 <option value="history">
@@ -2744,6 +2833,114 @@
   </article>
 </div>
 
+<!-- ======================================================
+     ROB
+======================================================= -->
+
+<div
+  class="col-md-4 tutor-item"
+  data-category="alevel vocational careerprep criminology uniformedprotectiveservices armypreparation"
+>
+  <article class="tutor-card h-100">
+
+    <div class="tutor-card-image">
+
+      <img
+        src="images/rob-criminology-tutor-uk.jpg"
+        alt="Rob - qualified Criminology, Uniformed Protective Services and Army Preparation tutor in Liverpool"
+        class="img-fluid"
+        loading="lazy"
+        decoding="async"
+      >
+
+    </div>
+
+    <div class="tutor-card-body d-flex flex-column">
+
+      <span class="tutor-tag">
+        A-Level · Level 3 · Army Preparation
+      </span>
+
+      <h3 class="tutor-name mb-1">
+        Rob
+      </h3>
+
+      <p class="tutor-location mb-2">
+
+        <i
+          class="bi bi-geo-alt-fill"
+          style="color:#a611ff;"
+        ></i>
+
+        Liverpool
+
+        &nbsp;·&nbsp;
+
+        <i
+          class="bi bi-camera-video-fill"
+          style="color:#a611ff;"
+        ></i>
+
+        Online Tutor
+
+      </p>
+
+      <p class="tutor-summary mb-3">
+        Rob is a qualified further education teacher, examiner,
+        moderator and course leader at Cronton Sixth Form College,
+        with around 20 years of teaching experience. A former
+        prison officer, he specialises in Criminology and Uniformed
+        Protective Services at Level 3 and also supports individuals
+        preparing to join the British Army.
+      </p>
+
+      <div class="tutor-meta-row mb-3">
+
+        <span class="tutor-badge">
+          Criminology
+        </span>
+
+        <span class="tutor-badge">
+          Uniformed Protective Services
+        </span>
+
+        <span class="tutor-badge">
+          Army Preparation
+        </span>
+
+        <span class="tutor-badge">
+          Qualified Teacher
+        </span>
+
+        <span class="tutor-badge">
+          Examiner &amp; Moderator
+        </span>
+
+        <span class="tutor-badge">
+          20 Years Teaching
+        </span>
+
+      </div>
+
+      <div class="tutor-bottom-row mt-auto">
+
+        <span class="tutor-price">
+          Starting from £44/hr
+        </span>
+
+        <a
+          href="tutor-rob.html"
+          class="btn btn-sm btn-outline-dark tutor-cta"
+        >
+          About Rob
+        </a>
+
+      </div>
+
+    </div>
+
+  </article>
+</div>
 
 <div class="col-md-4 tutor-item" data-category="gcse alevel maths chemistry biology physics">
   <article class="tutor-card h-100">
@@ -5211,6 +5408,8 @@
   </div>
 
 </div>
+</div>
+<!-- END TUTORS CONTAINER -->
 
  <!-- PRIVATE TUTOR MATCH – WIDE TWO-COLUMN CTA -->
 <section class="tutor-match-wide my-5 py-5">
@@ -5751,6 +5950,24 @@ addDbsBadges();
 
 const tutorOfferings = {
 
+/* =====================================================
+   ROB
+====================================================== */
+
+"tutor-rob.html": [
+
+  /* A-LEVEL / LEVEL 3 */
+  "alevel:criminology",
+  "alevel:uniformedprotectiveservices",
+
+  /* VOCATIONAL / APPLIED QUALIFICATIONS */
+  "vocational:criminology",
+  "vocational:uniformedprotectiveservices",
+
+  /* CAREER AND ENTRY PREPARATION */
+  "careerprep:armypreparation"
+
+],
 /* =====================================================
    ALBERT
 ====================================================== */
