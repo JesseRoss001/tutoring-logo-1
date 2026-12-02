@@ -23,9 +23,10 @@
     <lastmod>2026-04-15T15:10:43+00:00</lastmod>
     <priority>0.80</priority>
   </url>
+
 <url>
   <loc>https://northwalestutoring.com/find-tutors-north-wales-uk.html</loc>
-  <lastmod>2026-11-17</lastmod>
+  <lastmod>2026-12-02</lastmod>
   <priority>0.80</priority>
 </url>
 
@@ -67,7 +68,7 @@
 
 <url>
   <loc>https://northwalestutoring.com/sen-send-tutoring-north-wales-uk.html</loc>
-  <lastmod>2026-11-17</lastmod>
+  <lastmod>2026-12-02</lastmod>
   <priority>0.90</priority>
 </url>
   <!-- =====================================================
@@ -132,13 +133,6 @@
     <lastmod>2026-04-15T15:10:59+00:00</lastmod>
     <priority>0.64</priority>
   </url>
-
-  <url>
-    <loc>https://northwalestutoring.com/tutor-aimee.html</loc>
-    <lastmod>2026-04-15T15:10:59+00:00</lastmod>
-    <priority>0.64</priority>
-  </url>
-
 
 
   <!-- =====================================================
@@ -229,12 +223,6 @@
   </url>
 
   <url>
-    <loc>https://northwalestutoring.com/tutor-ffion.html</loc>
-    <lastmod>2026-09-07</lastmod>
-    <priority>0.64</priority>
-  </url>
-
-  <url>
     <loc>https://northwalestutoring.com/tutor-madeleine.html</loc>
     <lastmod>2026-09-07</lastmod>
     <priority>0.64</priority>
@@ -248,12 +236,6 @@
 
   <url>
     <loc>https://northwalestutoring.com/tutor-jordan.html</loc>
-    <lastmod>2026-09-26</lastmod>
-    <priority>0.64</priority>
-  </url>
-
-  <url>
-    <loc>https://northwalestutoring.com/tutor-zainab.html</loc>
     <lastmod>2026-09-26</lastmod>
     <priority>0.64</priority>
   </url>
@@ -378,6 +360,22 @@
 <url>
   <loc>https://northwalestutoring.com/tutor-rob.html</loc>
   <lastmod>2026-11-28</lastmod>
+  <priority>0.64</priority>
+</url>
+
+<!-- =====================================================
+     DECEMBER 2026 TUTOR PROFILES
+====================================================== -->
+
+<url>
+  <loc>https://northwalestutoring.com/tutor-uche.html</loc>
+  <lastmod>2026-12-02</lastmod>
+  <priority>0.64</priority>
+</url>
+
+<url>
+  <loc>https://northwalestutoring.com/tutor-solomon-primary.html</loc>
+  <lastmod>2026-12-02</lastmod>
   <priority>0.64</priority>
 </url>
 
